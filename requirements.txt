@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-google-genai
+python-dotenv
+sqlalchemy
+pandas
+plotly
+streamlit
+sqlglot
+ openpyxl
